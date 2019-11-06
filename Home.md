@@ -33,13 +33,15 @@ Pin mapping
     * KEY1 (top button, not used)
     * KEY2 (middle button, crown)
     * KEY3 (bottom button, not used)
-  * gyro and accelerometer ?
+  * gyro and accelerometer ? (SPI)  
+    Likely used as the step counter and raise to wake function
     * G1
     * G_SDI
     * G_SDO
     * G_SCLK
     * G_CS
-  * flash ?
+  * flash ? (SPI)  
+    Likely used to store the 30 day history, alarm settings, etc.
     * F1
     * F_SDI
     * F_SDO

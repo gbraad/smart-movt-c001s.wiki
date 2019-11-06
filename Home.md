@@ -1,0 +1,16 @@
+Welcome to the smart-movt-c001s wiki!
+=====================================
+
+Movement/PCB photos
+-------------------
+
+![](https://pixelfed.social/storage/m/ebbba457f15a41f29e66bf69f0a5a4d0c974249a/19dc92584914ec557fc762f338ebb32807264507/Jr0WyMZpTaHlEPzkOXU1ck0PFRdkZ8MwVznQussD.jpeg)
+![](https://pixelfed.social/storage/m/ebbba457f15a41f29e66bf69f0a5a4d0c974249a/19dc92584914ec557fc762f338ebb32807264507/ItRuyeY40ZmgOyqC2W9LYhhJBZHxigTJBqSTNKpT.jpeg)
+
+External resources
+------------------
+
+  * https://www.youtube.com/watch?v=5qTsNtHWjkY
+  * https://github.com/Freeyourgadget/Gadgetbridge/issues/1156
+  * http://www.poz1.com/lenovo-watch9-hacking/ (never published a part 2)
+

@@ -1,7 +1,7 @@
 Welcome to the smart-movt-c001s wiki!
 =====================================
 
-This movement is a combination of a regular watch movement/gearbox and a Nordic Semiconductor ARM-based processor to provide connectivity and integration with the other sensors.
+智芯C001S - This movement is a combination of a regular watch movement/gearbox and a Nordic Semiconductor ARM-based processor to provide connectivity and integration with other sensors.
 
 
 Movement/PCB photos

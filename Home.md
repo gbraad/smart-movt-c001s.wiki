@@ -21,6 +21,39 @@ Components
   * vibration motor
   
 
+Pin mapping
+-----------
+
+  * VBAT
+  * VDO
+  * BAT
+  * GND
+  * M_RST
+  * push buttons
+    * KEY1 (top button, not used)
+    * KEY2 (middle button, crown)
+    * KEY3 (bottom button, not used)
+  * gyro and accelerometer ?
+    * G1
+    * G_SDI
+    * G_SDO
+    * G_SCLK
+    * G_CS
+  * flash ?
+    * F1
+    * F_SDI
+    * F_SDO
+    * F_SCLK
+    * F_CS
+  * Serial/UART ?
+    * U_RX
+    * U_TX
+  * stepper motor interface ?
+    * MI+
+    * MI-
+  * two unnamed pads with pogo pins
+  * two battery terminal pads
+
 External resources
 ------------------
 

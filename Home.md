@@ -35,14 +35,12 @@ Pin mapping
     * KEY3 (bottom button, not used)
   * gyro and accelerometer ? (SPI)  
     Likely used as the step counter and raise to wake function
-    * G1
     * G_SDI
     * G_SDO
     * G_SCLK
     * G_CS
   * flash ? (SPI)  
     Likely used to store the 30 day history, alarm settings, etc.
-    * F1
     * F_SDI
     * F_SDO
     * F_SCLK
@@ -59,6 +57,11 @@ Pin mapping
   * two battery terminal pads
     * CR2032 +
     * CR2032 -
+  * F1
+  * G1
+
+Note:
+Are F1 and G1 the actual SWDIO and SWDCLK signals? They are named as such in the [reference layouts](https://www.nordicsemi.com/-/media/Software-and-other-downloads/Reference-Layouts/nRF52832CIAARefLayoutv10.zip)
 
 External resources
 ------------------

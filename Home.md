@@ -16,7 +16,7 @@ Components
 ----------
 
   * nRF52832
-  * Miyota/Citizen IL22 movement (?)
+  * Miyota/Citizen LTD 3 hand [2035 movement](https://www.esslinger.com/miyota-citizen-ltd-3-hand-quartz-watch-movement-2035-overall-height-4-7mm/)
 
 External resources
 ------------------

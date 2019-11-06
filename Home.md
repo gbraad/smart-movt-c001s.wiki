@@ -15,7 +15,7 @@ Movement/PCB photos
 Components
 ----------
 
-  * nRF52832
+  * nRF52832 (N52832 CIAABO) [product info](https://www.nordicsemi.com/Products/Low-power-short-range-wireless/nRF52832)
   * Miyota/Citizen LTD 3 hand [2035 movement](https://www.esslinger.com/miyota-citizen-ltd-3-hand-quartz-watch-movement-2035-overall-height-4-7mm/), [product info](https://miyotamovement.com/product/Super+2035/)
     * two-pole stepping motor
   * vibration motor

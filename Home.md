@@ -22,6 +22,7 @@ Components
 External resources
 ------------------
 
+  * http://www.coredatalife.com/#/about (2015.08.10)
   * https://www.youtube.com/watch?v=5qTsNtHWjkY
   * https://github.com/Freeyourgadget/Gadgetbridge/issues/1156
   * http://www.poz1.com/lenovo-watch9-hacking/ (never published a part 2)

@@ -16,7 +16,7 @@ Components
 ----------
 
   * nRF52832
-  * 
+  * Miyota/Citizen IL22 movement (?)
 
 External resources
 ------------------

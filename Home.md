@@ -52,7 +52,11 @@ Pin mapping
     * MI+
     * MI-
   * two unnamed pads with pogo pins
+    * SWDIO ?
+    * SWDCLK ?
   * two battery terminal pads
+    * CR2032 +
+    * CR2032 -
 
 External resources
 ------------------

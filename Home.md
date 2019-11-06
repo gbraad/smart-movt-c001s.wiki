@@ -34,5 +34,4 @@ Product images
 ![](http://cos.solepic.com/20171206/b_4093030_201712062028191114.jpg)
 ![](http://cos.solepic.com/20171206/b_4093030_201712062028186227.jpg)
 ![](http://cos.solepic.com/20171206/b_4093030_201712062028193528.jpg)
-![](http://cos.solepic.com/20171206/b_4093030_201712062028191114.jpg)
 ![](http://cos.solepic.com/20171206/b_4093030_201712062028181870.jpg)

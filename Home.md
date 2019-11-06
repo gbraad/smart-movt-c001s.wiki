@@ -1,7 +1,7 @@
-Welcome to the smart-movt-c001s wiki!
-=====================================
+About the SmartMovt C001S module
+================================
 
-智芯C001S - This movement is a combination of a regular watch movement/gearbox and a Nordic Semiconductor ARM-based processor to provide connectivity and integration with other sensors.
+智芯C001S - This movement is a combination of a regular watch movement/gearbox and a Nordic Semiconductor ARM-based processor to provide connectivity and integration with other sensors. This module has been used by both the Lenovo Watch 9 and Lenovo Watch S. Likely, this is also the module as used in the Simble smartwatch as advertised by SmartMovt
 
 
 Movement/PCB photos

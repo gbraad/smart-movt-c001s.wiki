@@ -77,6 +77,20 @@ External resources
   * https://github.com/Freeyourgadget/Gadgetbridge/issues/1156
   * http://www.poz1.com/lenovo-watch9-hacking/ (never published a part 2)
   * [智芯 SMART MOVT 超高性价比C001S 智能石英机芯/表芯](http://www.51sole.com/b2b/pd_135108451.htm)
+  * https://forum.xda-developers.com/wiki/Lenovo_Watch_9
+  * https://forum.xda-developers.com/wiki/Lenovo_Watch_S
+
+
+Firmware
+--------
+
+  * Watch 9  
+    http://prod.pmpd.ipowerful.cn/update/firmware/P1015/update.json
+    * http://prod.resource.firmware.ipowerful.cn/1542768604_P1015_0.4.0.zip
+  * Watch S  
+    http://prod.pmpd.ipowerful.cn/update/firmware/P1019/update.json
+    * http://prod.resource.firmware.ipowerful.cn/P1019_0.1.4.zip
+
 
 Product images
 --------------

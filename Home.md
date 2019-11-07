@@ -90,7 +90,16 @@ Firmware
   * Watch S  
     http://prod.pmpd.ipowerful.cn/update/firmware/P1019/update.json
     * http://prod.resource.firmware.ipowerful.cn/P1019_0.1.4.zip
-
+  * Mirror: https://drive.google.com/open?id=1EyGYlB2SbQzdUDwIXIbD6FyzFrw3mbeS  
+    Contains firmware for:
+    * Lenovo Watch 9 (0.4.0)  
+      https://drive.google.com/open?id=1kb4RDtBsEYl-BPpd_WdovNAgWf2KA7wc
+    * Lenovo Watch S (0.1.4)  
+      https://drive.google.com/open?id=1PjCDxN9llxPMbxMYVpoOUEV1eU1PoiIX
+    * Lenovo Watch X (0.5.4)  
+      https://drive.google.com/open?id=1JZDkPGviO6OAuAiBsD-P8Zm7Ih7FRuRo
+    * Lenovo Watch X Plus (0.7.5)  
+      https://drive.google.com/open?id=1-tlq4UhvH_Rm-KZ6nJAMSY4VK_Uv1y6A
 
 Product images
 --------------

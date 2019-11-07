@@ -23,6 +23,10 @@ Components
   * Miyota/Citizen LTD 3 hand [2035 movement](https://www.esslinger.com/miyota-citizen-ltd-3-hand-quartz-watch-movement-2035-overall-height-4-7mm/), [product info](https://miyotamovement.com/product/Super+2035/)
     * two-pole stepping motor
   * vibration motor
+  * flash memory  
+    Likely used to store the 30 day history, alarm settings, etc.
+  * gyroscope/accelerometer  
+    Likely used as the step counter and raise to wake function
   
 
 Pin mapping
@@ -38,13 +42,11 @@ Pin mapping
     * KEY2 (middle button, crown)
     * KEY3 (bottom button, not used)
   * gyro and accelerometer ? (SPI)  
-    Likely used as the step counter and raise to wake function
     * G_SDI
     * G_SDO
     * G_SCLK
     * G_CS
   * flash ? (SPI)  
-    Likely used to store the 30 day history, alarm settings, etc.
     * F_SDI
     * F_SDO
     * F_SCLK

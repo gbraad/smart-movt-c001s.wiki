@@ -9,8 +9,7 @@ Movement/PCB photos
 
 ![](https://pixelfed.social/storage/m/ebbba457f15a41f29e66bf69f0a5a4d0c974249a/19dc92584914ec557fc762f338ebb32807264507/Jr0WyMZpTaHlEPzkOXU1ck0PFRdkZ8MwVznQussD.jpeg)
 ![](https://pixelfed.social/storage/m/ebbba457f15a41f29e66bf69f0a5a4d0c974249a/19dc92584914ec557fc762f338ebb32807264507/ItRuyeY40ZmgOyqC2W9LYhhJBZHxigTJBqSTNKpT.jpeg)
-![](https://pixelfed.social/storage/m/ebbba457f15a41f29e66bf69f0a5a4d0c974249a/19dc92584914ec557fc762f338ebb32807264507/9KiBnHIodUSpRHti6Bu4wsqFZdDGGn5DnLve12nW.jpeg)
-
+![](https://user-images.githubusercontent.com/1894/68459866-6fcc2100-0241-11ea-8b9a-3c3e7860f538.JPG)
 
 Components
 ----------

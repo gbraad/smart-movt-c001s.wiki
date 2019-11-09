@@ -33,7 +33,7 @@ Pin mapping
 
   * VBAT
   * VDO
-  * BAT
+  * BAT (might actually read BAT- as this is GND)
   * GND
   * M_RST
   * push buttons
@@ -56,9 +56,7 @@ Pin mapping
   * stepper motor interface ?
     * MI+
     * MI-
-  * two unnamed pads with pogo pins
-    * SWDIO ?
-    * SWDCLK ?
+  * two unnamed pads with pogo pins which are connected to GND
   * two battery terminal pads
     * CR2032 +
     * CR2032 -

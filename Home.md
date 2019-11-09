@@ -58,8 +58,8 @@ Pin mapping
     * MI-
   * two unnamed pads with pogo pins which are connected to GND
   * two battery terminal pads
-    * CR2032 +
-    * CR2032 -
+    * CR2032 + (connected to VBAT)
+    * CR2032 - (connected to BAT, GND)
   * SWD
     * F1 - SWDCLK
     * G1 - SWDIO

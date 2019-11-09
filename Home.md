@@ -36,7 +36,8 @@ Pin mapping
   * BAT (might actually read BAT- as this is GND)
   * GND
   * M_RST
-  * push buttons
+  * push buttons  
+    These are pulled to GND and are identical to the outside button domes.
     * KEY1 (top button, not used)
     * KEY2 (middle button, crown)
     * KEY3 (bottom button, not used)
@@ -53,7 +54,8 @@ Pin mapping
   * Serial/UART ?
     * U_RX
     * U_TX
-  * stepper motor interface ?
+  * Stepper motor interface  
+    These are directly connected to the other side of the PCB which interfaces with the movement module
     * MI+
     * MI-
   * two unnamed pads with pogo pins which are connected to GND

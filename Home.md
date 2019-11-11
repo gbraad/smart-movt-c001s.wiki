@@ -67,7 +67,10 @@ Pin mapping
     * G1 - SWDIO
 
 
-Note: also see the nRF52832 documentation for the [pin assignment](https://infocenter.nordicsemi.com/index.jsp?topic=%2Fcom.nordic.infocenter.nrf52832.ps.v1.1%2Fpin.html)
+Note 1: also see the nRF52832 documentation for the [pin assignment](https://infocenter.nordicsemi.com/index.jsp?topic=%2Fcom.nordic.infocenter.nrf52832.ps.v1.1%2Fpin.html)
+
+Note 2: the SPI devices do not share the CLK and data lines, so it looks like they are set up in a multi-master, meaning that each device has it's own set of pins.
+
 
 External resources
 ------------------
